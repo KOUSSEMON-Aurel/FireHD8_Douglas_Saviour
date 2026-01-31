@@ -4,10 +4,6 @@
 *.img
 __pycache__/
 *.pyc
-logs/
-!logs/exploit_final_recovery.log
-!logs/load_payload_mod.py
-
 # Editor files
 .vscode/
 .idea/
