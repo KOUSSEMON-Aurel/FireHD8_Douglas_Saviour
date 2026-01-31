@@ -53,6 +53,4 @@ L'écran étant inutilisable, nous étions bloqués sur le "Setup Wizard" et l'a
 * **OS** : LineageOS 14.1 (Clean Android)
 * **Contrôle** : Via **Scrcpy** sur le PC (Clavier/Souris) ou Souris Bluetooth.
 * **Root** : Prêt pour Magisk (si besoin).
-
----
-*Généré par ton Assistant AI - 2026*
+* 
